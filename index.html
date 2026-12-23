@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uz">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#101426">
+<title>MARS SPACE — Kelajak shu yerdan boshlanadi</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101426;--orange:#ff6b35;--blue:#6578ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Manrope,system-ui,sans-serif;background:#f7f8fc;color:var(--ink)}
+.gradient-text{background:linear-gradient(90deg,#ff713d,#ffb13d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-grid{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:42px 42px}
+.glow{box-shadow:0 25px 80px rgba(255,107,53,.24)}
+.course-card{transition:transform .25s,box-shadow .25s}.course-card:hover{transform:translateY(-7px);box-shadow:0 24px 50px rgba(20,27,50,.12)}
+.float{animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px)}}
+.orbit{border:1px solid rgba(255,255,255,.16);border-radius:999px;position:absolute;inset:10%;transform:rotate(-24deg)}
+.orbit:after{content:"";position:absolute;width:13px;height:13px;background:#ff9b43;border-radius:50%;top:9%;left:14%;box-shadow:0 0 24px #ff9b43}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="fixed top-0 inset-x-0 z-40 bg-[#101426]/90 backdrop-blur-xl border-b border-white/10 text-white">
+ <div class="max-w-7xl mx-auto px-5 h-[76px] flex items-center justify-between">
+  <a href="#" class="flex items-center gap-3 font-black tracking-tight text-xl"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-400 to-orange-600 grid place-items-center text-white">M</span><span>MARS <span class="text-orange-400">SPACE</span></span></a>
+  <nav class="hidden lg:flex items-center gap-8 text-sm text-slate-300 font-semibold">
+   <a class="hover:text-white" href="#about">Markaz haqida</a><a class="hover:text-white" href="#courses">Kurslar</a><a class="hover:text-white" href="#teachers">Ustozlar</a><a class="hover:text-white" href="#reviews">Fikrlar</a>
+  </nav>
+  <button onclick="openModal()" class="hidden sm:inline-flex bg-orange-500 hover:bg-orange-400 text-white font-extrabold rounded-xl px-5 py-3 text-sm transition">Bepul konsultatsiya</button>
+  <button id="menuBtn" class="lg:hidden text-2xl" aria-label="Menyuni ochish">☰</button>
+ </div>
+ <div id="mobileMenu" class="hidden lg:hidden px-5 pb-5 space-y-3 text-slate-200 text-sm">
+  <a class="block" href="#about">Markaz haqida</a><a class="block" href="#courses">Kurslar</a><a class="block" href="#teachers">Ustozlar</a><a class="block" href="#reviews">Fikrlar</a>
+  <button onclick="openModal()" class="bg-orange-500 rounded-xl px-4 py-3 font-bold w-full">Bepul konsultatsiya</button>
+ </div>
+</header>
+
+<main>
+<section class="relative overflow-hidden bg-[#101426] text-white pt-36 pb-24 hero-grid">
+    <div class="absolute -top-40 -right-40 w-[600px] h-[600px] bg-orange-500/20 blur-[110px] rounded-full"></div>
+    <div class="absolute -bottom-48 -left-40 w-[500px] h-[500px] bg-indigo-500/20 blur-[110px] rounded-full"></div>
+ <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-[1.05fr_.95fr] gap-12 items-center relative z-10">
+  <div>
+      <div class="inline-flex items-center gap-2 rounded-full border border-orange-400/30 bg-orange-400/10 px-4 py-2 text-orange-200 text-xs font-extrabold tracking-wide mb-7"><span class="w-2 h-2 rounded-full bg-orange-400 animate-pulse"></span> KELAJAK KASBLARI AKADEMIYASI</div>
+   <h1 class="text-5xl sm:text-6xl xl:text-7xl leading-[1.04] font-black tracking-tight">Kelajagingni <span class="gradient-text">bugun</span> yarat.</h1>
+   <p class="mt-7 max-w-xl text-slate-300 text-lg leading-8">IT, dasturlash, robototexnika va ingliz tilini zamonaviy muhitda o‘rgan. G‘oyangni haqiqiy loyihaga aylantir!</p>
+   <div class="mt-9 flex flex-col sm:flex-row gap-4">
+    <button onclick="openModal()" class="glow bg-orange-500 hover:bg-orange-400 rounded-2xl px-7 py-4 font-extrabold transition">Bepul sinov darsiga yozilish <span class="ml-2">↗</span></button>
+    <a href="#courses" class="rounded-2xl border border-white/20 hover:bg-white/10 px-7 py-4 font-bold text-center transition">Kurslarni ko‘rish</a>
+   </div>
+   <div class="mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-slate-300"><span>✦ Amaliy loyihalar</span><span>✦ Tajribali mentorlar</span><span>✦ Qulay dars jadvali</span></div>
+  </div>
+  <div class="relative min-h-[390px] flex items-center justify-center">
+   <div class="absolute w-[350px] h-[350px] rounded-full bg-gradient-to-br from-orange-500/25 to-indigo-500/20 blur-2xl"></div>
+   <div class="orbit"></div><div class="orbit" style="inset:19%;transform:rotate(48deg)"></div>
+   <div class="float relative w-[min(390px,85vw)] aspect-square rounded-[2.5rem] border border-white/15 bg-gradient-to-br from-[#29314d] to-[#171d32] shadow-2xl p-7 flex flex-col justify-between">
+    <div class="flex justify-between items-start"><div><div class="text-xs text-slate-400 font-bold tracking-[.2em]">LEARN • BUILD • GROW</div><div class="text-3xl font-black mt-2">SPACE<br><span class="text-orange-400">FOR IDEAS</span></div></div><div class="w-12 h-12 rounded-2xl bg-orange-500 grid place-items-center text-2xl">✦</div></div>
+    <div class="grid grid-cols-2 gap-3">
+     <div class="rounded-2xl bg-white/10 p-4"><div class="text-3xl">💻</div><b class="block mt-2">Coding</b><span class="text-xs text-slate-400">Dasturlash</span></div>
+     <div class="rounded-2xl bg-white/10 p-4"><div class="text-3xl">🤖</div><b class="block mt-2">Robotics</b><span class="text-xs text-slate-400">Robototexnika</span></div>
+     <div class="rounded-2xl bg-white/10 p-4"><div class="text-3xl">🌐</div><b class="block mt-2">English</b><span class="text-xs text-slate-400">Til ko‘nikmalari</span></div>
+     <div class="rounded-2xl bg-white/10 p-4"><div class="text-3xl">🎨</div><b class="block mt-2">Design</b><span class="text-xs text-slate-400">Kreativ fikrlash</span></div>
+    </div>
+    <div class="flex items-center justify-between text-xs text-slate-400"><span>YOUR NEXT CHAPTER STARTS HERE</span><span class="text-orange-400 font-black">M/S</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="py-20">
+ <div class="max-w-7xl mx-auto px-5">
+  <div class="grid md:grid-cols-4 gap-4">
+   <div class="md:col-span-2 rounded-3xl bg-white p-8 border border-slate-100"><p class="text-orange-500 font-extrabold text-xs tracking-[.2em]">BIZNING YONDASHUV</p><h2 class="mt-3 text-3xl sm:text-4xl font-black">Faqat o‘rganma — <span class="gradient-text">yarat!</span></h2><p class="mt-4 text-slate-500 leading-7">Har bir darsda o‘quvchilar izlanadi, tajriba qiladi va o‘z loyihasini ishlab chiqadi. Biz bilimni amaliyot bilan mustahkamlaymiz.</p></div>
+   <div class="rounded-3xl bg-[#172039] text-white p-8"><div class="text-4xl">🧠</div><h3 class="font-extrabold text-xl mt-5">Tanqidiy fikrlash</h3><p class="text-slate-400 text-sm mt-2 leading-6">Muammoni tahlil qilish va yechim topish.</p></div>
+   <div class="rounded-3xl bg-orange-500 text-white p-8"><div class="text-4xl">🚀</div><h3 class="font-extrabold text-xl mt-5">Real loyihalar</h3><p class="text-orange-100 text-sm mt-2 leading-6">O‘z g‘oyangni ishga tushirish imkoniyati.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="courses" class="py-20 bg-white">
+ <div class="max-w-7xl mx-auto px-5">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-10"><div><p class="text-orange-500 font-extrabold text-xs tracking-[.2em]">YO‘NALISHLAR</p><h2 class="text-4xl sm:text-5xl font-black mt-3">O‘zingga mos <span class="gradient-text">kursni tanla</span></h2></div><p class="text-slate-500 max-w-md">Boshlang‘ich darajadan boshlab, bosqichma-bosqich yangi ko‘nikmalarni egalla.</p></div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+   <article class="course-card rounded-3xl border border-slate-100 p-6"><div class="w-14 h-14 rounded-2xl bg-blue-50 grid place-items-center text-3xl">💻</div><h3 class="text-xl font-black mt-5">Dasturlash</h3><p class="text-slate-500 text-sm mt-2 leading-6">HTML, CSS, JavaScript va web-loyihalar yaratish.</p><div class="mt-6 text-xs font-extrabold text-blue-600">WEB DEVELOPMENT ↗</div></article>
+   <article class="course-card rounded-3xl border border-slate-100 p-6"><div class="w-14 h-14 rounded-2xl bg-orange-50 grid place-items-center text-3xl">🤖</div><h3 class="text-xl font-black mt-5">Robototexnika</h3><p class="text-slate-500 text-sm mt-2 leading-6">Konstruktorlar, sensorlar va aqlli qurilmalar.</p><div class="mt-6 text-xs font-extrabold text-orange-600">ROBOTICS ↗</div></article>
+   <article class="course-card rounded-3xl border border-slate-100 p-6"><div class="w-14 h-14 rounded-2xl bg-green-50 grid place-items-center text-3xl">🌍</div><h3 class="text-xl font-black mt-5">Ingliz tili</h3><p class="text-slate-500 text-sm mt-2 leading-6">Gapirish, tinglash va kundalik muloqot amaliyoti.</p><div class="mt-6 text-xs font-extrabold text-green-600">ENGLISH ↗</div></article>
+   <article class="course-card rounded-3xl border border-slate-100 p-6"><div class="w-14 h-14 rounded-2xl bg-purple-50 grid place-items-center text-3xl">🎨</div><h3 class="text-xl font-black mt-5">Grafik dizayn</h3><p class="text-slate-500 text-sm mt-2 leading-6">Rang, kompozitsiya va raqamli dizayn asoslari.</p><div class="mt-6 text-xs font-extrabold text-purple-600">CREATIVE DESIGN ↗</div></article>
+  </div>
+ </div>
+</section>
+
+<section class="py-20 bg-[#101426] text-white">
+ <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+  <div><p class="text-orange-400 font-extrabold text-xs tracking-[.2em]">O‘QUV MUHITI</p><h2 class="text-4xl sm:text-5xl font-black mt-3">G‘oyalar uchun <span class="gradient-text">katta maydon</span></h2><p class="text-slate-400 mt-5 leading-7">Qulay sinfxonalar, zamonaviy kompyuterlar, jamoaviy loyihalar va do‘stona muhit — o‘rganish uchun kerakli sharoitlar bir joyda.</p><button onclick="openModal()" class="mt-8 bg-orange-500 hover:bg-orange-400 rounded-xl px-6 py-4 font-extrabold">Markaz bilan tanishish</button></div>
+  <div class="grid grid-cols-2 gap-4">
+   <div class="rounded-3xl bg-gradient-to-br from-indigo-500 to-blue-700 p-6 min-h-48 flex flex-col justify-between"><span class="text-4xl">🖥️</span><b class="text-lg">IT laboratoriya</b></div>
+   <div class="rounded-3xl bg-gradient-to-br from-orange-400 to-red-500 p-6 min-h-48 flex flex-col justify-between mt-8"><span class="text-4xl">🧩</span><b class="text-lg">Amaliy mashg‘ulot</b></div>
+   <div class="rounded-3xl bg-gradient-to-br from-emerald-500 to-teal-700 p-6 min-h-48 flex flex-col justify-between"><span class="text-4xl">👥</span><b class="text-lg">Jamoaviy ish</b></div>
+   <div class="rounded-3xl bg-gradient-to-br from-violet-500 to-purple-800 p-6 min-h-48 flex flex-col justify-between mt-8"><span class="text-4xl">🏆</span><b class="text-lg">Loyiha taqdimoti</b></div>
+  </div>
+ </div>
+</section>
+
+<section id="teachers" class="py-20">
+ <div class="max-w-7xl mx-auto px-5 text-center"><p class="text-orange-500 font-extrabold text-xs tracking-[.2em]">MENTORLAR</p><h2 class="text-4xl sm:text-5xl font-black mt-3">O‘rganishda <span class="gradient-text">hamrohing</span></h2><p class="text-slate-500 mt-4 max-w-2xl mx-auto">Mentorlarimiz mavzularni sodda tushuntiradi, savollaringga javob beradi va loyihalaringda yo‘l ko‘rsatadi.</p>
+  <div class="grid sm:grid-cols-3 gap-5 mt-10 text-left">
+   <div class="bg-white rounded-3xl p-6 border border-slate-100"><div class="h-36 rounded-2xl bg-gradient-to-br from-blue-100 to-indigo-200 grid place-items-center text-6xl">👨🏻‍💻</div><h3 class="font-black text-xl mt-5">IT mentori</h3><p class="text-slate-500 text-sm mt-1">Dasturlash va web texnologiyalar</p></div>
+   <div class="bg-white rounded-3xl p-6 border border-slate-100"><div class="h-36 rounded-2xl bg-gradient-to-br from-orange-100 to-amber-200 grid place-items-center text-6xl">👩🏻‍🏫</div><h3 class="font-black text-xl mt-5">English mentori</h3><p class="text-slate-500 text-sm mt-1">Muloqot va til ko‘nikmalari</p></div>
+   <div class="bg-white rounded-3xl p-6 border border-slate-100"><div class="h-36 rounded-2xl bg-gradient-to-br from-green-100 to-teal-200 grid place-items-center text-6xl">🧑🏽‍🔬</div><h3 class="font-black text-xl mt-5">Robotics mentori</h3><p class="text-slate-500 text-sm mt-1">Robototexnika va muhandislik</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="reviews" class="py-16 bg-orange-50">
+ <div class="max-w-5xl mx-auto px-5 text-center"><p class="text-orange-600 font-extrabold text-xs tracking-[.2em]">O‘QUVCHI TAJRIBASI</p><h2 class="text-3xl sm:text-4xl font-black mt-3">Har bir katta natija <span class="gradient-text">birinchi qadamdan</span></h2><p class="text-slate-600 mt-4">Sinov darsiga kel, muhitni ko‘r va o‘zing uchun to‘g‘ri yo‘nalishni tanla.</p><button onclick="openModal()" class="mt-7 bg-[#101426] hover:bg-slate-800 text-white rounded-xl px-7 py-4 font-extrabold">Birinchi qadamni qo‘y ↗</button></div>
+</section>
+</main>
+
+<footer class="bg-[#101426] text-white py-12">
+ <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row justify-between gap-8">
+  <div><div class="font-black text-2xl">MARS <span class="text-orange-400">SPACE</span></div><p class="text-slate-400 text-sm mt-3 max-w-sm">Kelajak ko‘nikmalari, yangi g‘oyalar va katta maqsadlar uchun ta’lim maydoni.</p></div>
+  <div class="text-sm text-slate-400 space-y-2"><div class="text-white font-bold mb-3">Aloqa</div><p>Telefon: +998 90 000 00 00</p><p>Manzil: Toshkent shahri</p><p>Telegram: @your_center</p></div>
+  <div class="text-sm text-slate-400 space-y-2"><div class="text-white font-bold mb-3">Sahifalar</div><a class="block hover:text-white" href="#courses">Kurslar</a><a class="block hover:text-white" href="#about">Biz haqimizda</a><a class="block hover:text-white" href="#teachers">Mentorlar</a></div>
+ </div>
+ <div class="max-w-7xl mx-auto px-5 mt-10 pt-6 border-t border-white/10 text-xs text-slate-500">© 2026 MARS SPACE concept. Bu mustaqil demo loyiha, rasmiy MARS SPACE sayti emas.</div>
+</footer>
+
+<div id="applyModal" class="hidden fixed inset-0 z-50 bg-[#080d1acc] backdrop-blur-sm items-center justify-center p-4">
+ <div class="bg-white rounded-3xl p-7 sm:p-9 w-full max-w-lg relative shadow-2xl">
+  <button onclick="closeModal()" class="absolute right-5 top-4 text-2xl text-slate-400 hover:text-slate-900" aria-label="Yopish">×</button>
+  <p class="text-orange-500 text-xs font-black tracking-[.2em]">BEPUL KONSULTATSIYA</p><h2 class="text-3xl font-black mt-2">Ariza qoldir</h2><p class="text-slate-500 text-sm mt-2">Ma’lumotlaringizni kiriting, biz siz bilan bog‘lanamiz.</p>
+  <form id="leadForm" class="mt-6 space-y-4">
+   <input required name="name" placeholder="Ismingiz" class="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-orange-400">
+   <input required name="phone" type="tel" placeholder="Telefon raqamingiz" class="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-orange-400">
+   <select name="course" class="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-orange-400"><option>Dasturlash</option><option>Robototexnika</option><option>Ingliz tili</option><option>Grafik dizayn</option><option>Hali tanlamadim</option></select>
+   <button class="w-full rounded-xl bg-orange-500 hover:bg-orange-400 text-white font-extrabold py-4">Arizani yuborish</button>
+  </form>
+  <p id="formMessage" class="text-sm text-green-700 mt-4 hidden"></p>
+  <p class="text-xs text-slate-400 mt-3">Demo: ariza ushbu brauzer xotirasida saqlanadi. Haqiqiy yuborish uchun backend yoki Telegram bot ulash kerak.</p>
+ </div>
+</div>
+<script>
+const modal=document.getElementById('applyModal');
+function openModal(){modal.classList.remove('hidden');modal.classList.add('flex')}
+function closeModal(){modal.classList.add('hidden');modal.classList.remove('flex')}
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+document.querySelectorAll('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('hidden')));
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.getElementById('leadForm').addEventListener('submit',e=>{
+ e.preventDefault();const data=Object.fromEntries(new FormData(e.target).entries());
+ const leads=JSON.parse(localStorage.getItem('marsSpaceLeads')||'[]');leads.push({...data,createdAt:new Date().toISOString()});localStorage.setItem('marsSpaceLeads',JSON.stringify(leads));
+ const msg=document.getElementById('formMessage');msg.textContent='Rahmat! Arizangiz ushbu qurilmada saqlandi.';msg.classList.remove('hidden');e.target.reset();
+});
+</script>
+</body>
+</html>'''
+
+out = Path("/mnt/data/mars_space_learning_center.html")
+out.write_text(html, encoding="utf-8")
+print(f"Sayt tayyor: {out} ({len(html):,} belgi)")
+from pathlib import Path
+
+p = Path("/mnt/data/mars_space_learning_center.html")
+html = p.read_text(encoding="utf-8")
+
+# Make each course card provide a working path into the application form.
+repls = [
+('''<div class="mt-6 text-xs font-extrabold text-blue-600">WEB DEVELOPMENT ↗</div>''',
+'''<button type="button" onclick="openModal('Dasturlash')" class="mt-6 text-xs font-extrabold text-blue-600 hover:underline">Kursga yozilish ↗</button>'''),
+('''<div class="mt-6 text-xs font-extrabold text-orange-600">ROBOTICS ↗</div>''',
+'''<button type="button" onclick="openModal('Robototexnika')" class="mt-6 text-xs font-extrabold text-orange-600 hover:underline">Kursga yozilish ↗</button>'''),
+('''<div class="mt-6 text-xs font-extrabold text-green-600">ENGLISH ↗</div>''',
+'''<button type="button" onclick="openModal('Ingliz tili')" class="mt-6 text-xs font-extrabold text-green-600 hover:underline">Kursga yozilish ↗</button>'''),
+('''<div class="mt-6 text-xs font-extrabold text-purple-600">CREATIVE DESIGN ↗</div>''',
+ '''<button type="button" onclick="openModal('Grafik dizayn')" class="mt-6 text-xs font-extrabold text-purple-600 hover:underline">Kursga yozilish ↗</button>''')
+]
+for old, new in repls:
+    if old not in html:
+        raise ValueError(f"Expected course element not found: {old[:40]}")
+    html = html.replace(old, new, 1)
+
+# Add a local applications viewer, so the form's saved data can actually be checked.
+html = html.replace(
+'''<div class="text-sm text-slate-400 space-y-2"><div class="text-white font-bold mb-3">Sahifalar</div><a class="block hover:text-white" href="#courses">Kurslar</a><a class="block hover:text-white" href="#about">Biz haqimizda</a><a class="block hover:text-white" href="#teachers">Mentorlar</a></div>''',
+'''<div class="text-sm text-slate-400 space-y-2"><div class="text-white font-bold mb-3">Sahifalar</div><a class="block hover:text-white" href="#courses">Kurslar</a><a class="block hover:text-white" href="#about">Biz haqimizda</a><a class="block hover:text-white" href="#teachers">Mentorlar</a><button type="button" onclick="showApplications()" class="block text-orange-300 hover:text-white pt-2">Saqlangan arizalar</button></div>'''
+)
+
+html = html.replace(
+'''<div id="applyModal" class="hidden fixed inset-0 z-50 bg-[#080d1acc] backdrop-blur-sm items-center justify-center p-4">''',
+'''<div id="applicationsModal" class="hidden fixed inset-0 z-50 bg-[#080d1acc] backdrop-blur-sm items-center justify-center p-4">
+ <div class="bg-white rounded-3xl p-7 w-full max-w-2xl max-h-[85vh] overflow-auto relative">
+  <button onclick="closeApplications()" class="absolute right-5 top-4 text-2xl text-slate-400" aria-label="Yopish">×</button>
+  <h2 class="text-2xl font-black">Saqlangan arizalar</h2>
+  <p class="text-sm text-slate-500 mt-1">Bu ro‘yxat faqat shu brauzer va qurilmada ko‘rinadi.</p>
+  <div id="applicationsList" class="mt-5 space-y-3"></div>
+  <button onclick="clearApplications()" class="mt-5 rounded-xl bg-red-50 text-red-600 px-4 py-3 font-bold">Barcha arizalarni o‘chirish</button>
+ </div>
+</div>
+<div id="applyModal" class="hidden fixed inset-0 z-50 bg-[#080d1acc] backdrop-blur-sm items-center justify-center p-4">'''
+)
+
+html = html.replace(
+'''const modal=document.getElementById('applyModal');
+function openModal(){modal.classList.remove('hidden');modal.classList.add('flex')}
+function closeModal(){modal.classList.add('hidden');modal.classList.remove('flex')}''',
+'''const modal=document.getElementById('applyModal');
+const applicationsModal=document.getElementById('applicationsModal');
+function openModal(course=''){modal.classList.remove('hidden');modal.classList.add('flex');if(course)document.querySelector('#leadForm select[name="course"]').value=course}
+function closeModal(){modal.classList.add('hidden');modal.classList.remove('flex')}
+function closeApplications(){applicationsModal.classList.add('hidden');applicationsModal.classList.remove('flex')}
+function showApplications(){
+ const list=document.getElementById('applicationsList');
+ const leads=JSON.parse(localStorage.getItem('marsSpaceLeads')||'[]');
+ list.innerHTML='';
+ if(!leads.length){list.innerHTML='<p class="text-slate-500 bg-slate-50 rounded-xl p-4">Hozircha arizalar yo‘q.</p>';}
+ leads.slice().reverse().forEach((lead,i)=>{
+  const card=document.createElement('div');card.className='rounded-xl border border-slate-200 p-4';
+  const title=document.createElement('b');title.textContent=lead.name+' — '+lead.course;
+  const phone=document.createElement('p');phone.className='text-sm text-slate-600 mt-1';phone.textContent='Telefon: '+lead.phone;
+  const date=document.createElement('p');date.className='text-xs text-slate-400 mt-1';date.textContent=new Date(lead.createdAt).toLocaleString('uz-UZ');
+  card.append(title,phone,date);list.appendChild(card);
+ });
+ applicationsModal.classList.remove('hidden');applicationsModal.classList.add('flex');
+}
+function clearApplications(){if(confirm('Barcha saqlangan arizalar o‘chirilsinmi?')){localStorage.removeItem('marsSpaceLeads');showApplications();}}'''
+)
+
+html = html.replace(
+'''modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});''',
+'''modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+applicationsModal.addEventListener('click',e=>{if(e.target===applicationsModal)closeApplications()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeApplications()}});'''
+)
+
+# Add a clearer success message and avoid malformed localStorage content crashing the form.
+html = html.replace(
+'''const leads=JSON.parse(localStorage.getItem('marsSpaceLeads')||'[]');leads.push({...data,createdAt:new Date().toISOString()});localStorage.setItem('marsSpaceLeads',JSON.stringify(leads));''',
+'''let leads=[];try{leads=JSON.parse(localStorage.getItem('marsSpaceLeads')||'[]');if(!Array.isArray(leads))leads=[];}catch(_){leads=[];}leads.push({...data,createdAt:new Date().toISOString()});localStorage.setItem('marsSpaceLeads',JSON.stringify(leads));'''
+)
+
+out = Path("/mnt/data/mars_space_learning_center_working.html")
+out.write_text(html, encoding="utf-8")
+print(f"Interaktiv versiya tayyor: {out} ({len(html):,} belgi)")
+
+
